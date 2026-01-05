@@ -4,8 +4,6 @@ I’m a passionate **B.Tech Computer Science student at RV University** driven b
 My journey spans **computer science, machine learning, full-stack development, and robotics**, with a strong focus on building practical, real-world solutions.
 
 
-![<username>'s Stats](https://github-readme-stats.vercel.app/api?username=t-vaibhavkumar&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-
 ## 🚀 About Me
 
 - 🎓 B.Tech CSE student at **RV University** (GPA: 9.10)
