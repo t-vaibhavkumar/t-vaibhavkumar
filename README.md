@@ -6,8 +6,8 @@ My journey spans **computer science, machine learning, full-stack development, a
 
 ## About Me
 
-- B.Tech CSE student at **RV University** (GPA: 9.10)
--  Strong interest in **machine learning and robotics
+- B.Tech CSE student at **RV University**
+-  Strong interest in **machine learning and robotics**
 -  Hands-on experience building **AI systems, full-stack platforms, and autonomous robots**
 -  Enjoy bridging theory and practice through experimentation and late-night debugging
 
